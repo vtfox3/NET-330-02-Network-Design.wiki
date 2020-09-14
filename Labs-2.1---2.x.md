@@ -1,0 +1,1 @@
+Lab 2.1 centered on [[designing a network]] for a school and building it in packet tracer.
