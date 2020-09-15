@@ -4,7 +4,7 @@ Commands to navigate different modes on a Cisco Switch / Router
 * _show run_ -- shows running configuration
 * _write_ -- saves changes to startup configuration
 * _setup_
-  
+ --------------------------------------------------------------------- 
 How to add VLANs to a switch's database
 
 * Open _config_ tab on the switch
