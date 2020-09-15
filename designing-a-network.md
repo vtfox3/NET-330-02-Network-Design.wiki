@@ -12,7 +12,7 @@ How to add VLANs to a switch's database
 * Click _Add_  
 
 How to add VLANs to a switch  
-_Only do this after VLANs have been added to the switch's database_
+(_Only do this after VLANs have been added to the switch's database_)
 * (from "config" mode) _interface range FastEthernet 0/x-y_
 * (automatically enters you into "config-if-range" mode) _switchport access vlan x_
 
