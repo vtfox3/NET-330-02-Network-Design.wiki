@@ -3,6 +3,7 @@ Commands to navigate different modes on a Cisco Switch / Router
 * _enable_ -- enters enable mode
 * _show run_ -- shows running configuration
 * _write_ -- saves changes to startup configuration
+* _setup_
   
 How to add VLANs to a switch's database
 
@@ -10,8 +11,10 @@ How to add VLANs to a switch's database
 * Enter the VLAN number and name you wish to add to the switch
 * Click _Add_  
 
-How to add VLANs to a switch
-* 
+How to add VLANs to a switch  
+_Only do this after VLANs have been added to the switch's database_
+* (from "config" mode) _interface range FastEthernet 0/x-y_
+* (automatically enters you into "config-if-range" mode) _switchport access vlan x_
 
 How to set up access and trunk ports on a switch  
 Configuring interfaces in ranges  
