@@ -16,6 +16,9 @@ How to add VLANs to a switch
 * (from "config" mode) _interface range FastEthernet 0/x-y_ (where x is the first port and y is the last port)
 * (automatically enters you into "config-if-range" mode) _switchport access vlan x_ (where x is the VLAN you wish to add)
 -----------------------------------------------------------------------
-How to set up access and trunk ports on a switch  
+How to set up access and trunk ports on a switch 
+* On the switch of your choosing, pick a connection interface that you want to make a trunk port
+* Click the drop-down menu that currently says "access" and switch that to "trunk"
+* Assign the appropriate VLANs
 ----------------------------------------------------
 Configuring interfaces in ranges  
