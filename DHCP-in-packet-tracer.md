@@ -16,3 +16,5 @@
 5. "ip helper-address xxx.xxx.xxx.xxx" -- router address
 6. "exit"
 7. repeat for all vlan's using dhcp
+
+## Go through and enable DHCP on all machines connected to these routers 
