@@ -13,6 +13,6 @@
 2. "enable"
 3. "config t"
 4. "interface vlan xxx"
-5. "ip helper-address xxx.xxx.xxx.xxx"
+5. "ip helper-address xxx.xxx.xxx.xxx" -- router address
 6. "exit"
 7. repeat for all vlan's using dhcp
