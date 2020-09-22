@@ -7,3 +7,12 @@
 6. Subnet mask for specific VLAN -- very important to get correct
 7. Set max users 50 above the required users for the VLAN
 8. When finished, click "Add"
+
+## Configuring a DHCP relay:
+1. Open the router for your current vlan's cli
+2. "enable"
+3. "config t"
+4. "interface vlan xxx"
+5. "ip helper-address xxx.xxx.xxx.xxx"
+6. "exit"
+7. repeat for all vlan's using dhcp
