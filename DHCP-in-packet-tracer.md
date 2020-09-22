@@ -1,0 +1,9 @@
+## How to set up DHCP in packet tracer. 
+1. Go into the server you wish to make a DHCP server --> Services tab --> DHCP
+2. Name the pool the name of the VLAN this will supply IPs to
+3. The default gateway is the router IP for the VLAN of choice
+4. DNS stays at 0.0.0.0
+5. Start IP fourth octet can be anything (use 10 or 100)
+6. Subnet mask for specific VLAN -- very important to get correct
+7. Set max users 50 above the required users for the VLAN
+8. When finished, click "Add"
