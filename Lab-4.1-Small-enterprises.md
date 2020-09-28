@@ -7,10 +7,9 @@ This lab consisted of everything we had done up to this point in packet tracer.
 * Use 2960 switches on core and edge layers
 * Border layer should use a 3560 multilayer switch
 ---
-##
-Build process:
+## Build process:  
 * Enable routing on Border layer multilayer switch (_ip routing_) 
-*
+* 
 *
 *
 *
