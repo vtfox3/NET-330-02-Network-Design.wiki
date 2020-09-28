@@ -26,4 +26,7 @@ This lab consisted of everything we had done up to this point in packet tracer.
   * Name: dhcp.fifty-four.com
   * Address 10.54.6.2 (address of DHCP server)
   * Type: A Record  
-Repeat for ns.fifty-four.com but set Address to IP of DNS server
+Repeat for ns.fifty-four.com but set Address to IP of DNS server  
+* Go back to DHCP server -> services -> DHCP
+  * Input DNS server address under DNS Server for all server pools + click save
+  * On all endpoint machines change Gateway/DNS IPv4 from DHCP to static and back to DHCP to reset connection
