@@ -22,7 +22,7 @@ This lab consisted of everything we had done up to this point in packet tracer.
 * Static IP should be in the range of networking services vlan (in this case xx.xx.6.x)
 * Make sure Subnet mask is correct
 * Service -> DNS
- * Turn DNS Service ON
- * Name: dhcp.fifty-four.com
- * Address 10.54.6.2 (address of DHCP server)
- * Type: A Record
+  * Turn DNS Service ON
+  * Name: dhcp.fifty-four.com
+  * Address 10.54.6.2 (address of DHCP server)
+  * Type: A Record
