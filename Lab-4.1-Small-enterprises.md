@@ -9,9 +9,9 @@ This lab consisted of everything we had done up to this point in packet tracer.
 ---
 ## Build process:  
 * Enable routing on Border layer multilayer switch (_ip routing_) 
-* 
-*
-*
-*
+* Add VLANs to multilayer switch
+* Add IPs to VLAN interfaces
+* First three FE ports should be trunk ports with all VLANs 
+* All of these steps are covered in [[designing a network]]
 ## DHCP related stuff:
 [[DHCP in packet tracer]]
