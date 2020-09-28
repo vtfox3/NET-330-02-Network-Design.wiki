@@ -13,7 +13,7 @@ This lab consisted of everything we had done up to this point in packet tracer.
 * Add IPs to VLAN interfaces
 * First three FE ports should be trunk ports with all VLANs 
 * All of these steps are covered in [[designing a network]]
-## DHCP related stuff:
-[[DHCP in packet tracer]]
+## DHCP related stuff:  
+[[DHCP in packet tracer]]  
 ---
 ## Configuring DNS:
