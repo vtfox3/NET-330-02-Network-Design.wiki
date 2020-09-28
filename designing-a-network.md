@@ -1,4 +1,4 @@
-Back to [[4.1 subnet design]]
+Back to [[4.1 small enterprises]]
 Commands to navigate different modes on a Cisco Switch / Router  
 * _exit_ -- exits current mode
 * _enable_ -- enters enable mode
