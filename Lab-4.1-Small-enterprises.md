@@ -25,4 +25,5 @@ This lab consisted of everything we had done up to this point in packet tracer.
   * Turn DNS Service ON
   * Name: dhcp.fifty-four.com
   * Address 10.54.6.2 (address of DHCP server)
-  * Type: A Record
+  * Type: A Record  
+Repeat for ns.fifty-four.com but set Address to IP of DNS server
