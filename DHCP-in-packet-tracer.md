@@ -17,4 +17,8 @@
 6. "exit"
 7. repeat for all vlan's using dhcp
 
-## Go through and enable DHCP on all machines connected to these routers 
+## Go through and enable DHCP on all machines connected to these routers  
+
+
+
+[[Lab 4.1 Small enterprises]]
