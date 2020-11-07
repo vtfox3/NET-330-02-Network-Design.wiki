@@ -6,4 +6,5 @@ Welcome to the NET-330-02-Network-Design wiki!
 * [[DHCP in packet tracer]]
 * [[Lab 4.1 Small enterprises]]  
 * [[Labs 5.1 - 5.3]]  
-* [[Labs 6.1 - 8.2]]
+* [[Labs 6.1 - 8.2]]  
+* [[Lab 10.1]]
