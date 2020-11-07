@@ -1,8 +1,18 @@
 ## STANDARD ACL
 
+To set up a standard access list
+
 ```
-device(config)# ip access-list standard Net1
+device(config)# ip access-list standard [acl name]
 device(config-std-nacl-Net1)# deny host 10.157.22.26 
 device(config-std-nacl-Net1)# deny 10.16.4.0 0.0.0.255
-device(config-std-nacl-Net1)# permit any 
+device(config-std-nacl-Net1)# permit/deny any 
 ```
+Then apply it to the interface neccessary:
+```
+device(config)# int eth 1/1 
+device(config-if-e10000-1/1)# ip access-group [acl name] in
+```
+use in or out at the end of line two depending on:  
+In–when you are running traffic coming INTO the interface through an ACL.
+Out–when you are running traffic leaving the interface through an ACL.
