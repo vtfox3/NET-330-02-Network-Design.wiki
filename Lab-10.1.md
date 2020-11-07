@@ -33,3 +33,4 @@ Again, apply it to the interface of choice:
 (config)# interface fastEthernet 0/0 
 (config-if)# ip access-group MYACL in
 ```
+and use in/out respectively
