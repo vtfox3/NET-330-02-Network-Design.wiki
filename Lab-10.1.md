@@ -16,7 +16,8 @@ device(config-if-e10000-1/1)# ip access-group [acl name] in
 use in or out at the end of line two depending on:  
   
 In–when you are running traffic coming INTO the interface through an ACL.  
-Out–when you are running traffic leaving the interface through an ACL.
+Out–when you are running traffic leaving the interface through an ACL.  
+
 ---
 
 ## EXTENDED ACL
