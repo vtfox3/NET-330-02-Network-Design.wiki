@@ -27,3 +27,8 @@ Create the access list:
 (config-nacl-myacl)# deny tcp 10.0.0.0 0.0.0.255 10.0.1.0 0.0.0.255 eq 23   
 (config-nacl-myacl)# permit ip any any  
 ```
+Again, apply it to the interface of choice:
+```
+(config)# interface fastEthernet 0/0 
+(config-if)# ip access-group MYACL in
+```
